@@ -1,0 +1,346 @@
+ 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="DBC - Daily Dose of Delicious. Authentic handcrafted pizzas, delivered fresh to your door. Order online from our full menu." />
+<title>DBC Pizza — Daily Dose of Delicious</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<script type="module" src="app.js"></script>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="#home" class="logo">
+      <img src="logo.jpg" alt="DBC Pizza logo" class="logo-img" />
+      <span class="logo-text-wrap">
+        <span class="logo-text">DBC</span>
+        <span class="logo-tag">Daily Dose of Delicious</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="customerView">
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="hero-badge">🔥 Wood-fired &amp; hand-tossed • 30-min delivery</span>
+        <h1 class="hero-title">Your <span class="accent">Daily Dose</span> of Delicious</h1>
+        <p class="hero-subtitle">From Ultimates to Legends, every DBC pizza is hand-stretched, loaded with real ingredients, and fired fresh the moment you order — delivered piping hot across town.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary btn-lg">
+            Explore The Menu
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#about" class="btn btn-outline btn-lg">Our Story</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>18+</strong><span>Signature Pizzas</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>4.9★</strong><span>Average Rating</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>30m</strong><span>Fast Delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-pizza-wrap">
+          <div class="hero-pizza-glow"></div>
+          <img src="https://images.pexels.com/photos/803290/pexels-photo-803290.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=700" alt="Freshly baked wood-fired pizza" class="hero-pizza" />
+          <div class="floating-card card-rating">
+            <span class="rating-icon">⭐</span>
+            <div><strong>4.9</strong><small>2,400+ reviews</small></div>
+          </div>
+          <div class="floating-card card-time">
+            <span class="time-icon">⏱️</span>
+            <div><strong>30 min</strong><small>Avg. delivery</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-item"><div class="feature-icon">🚚</div><div><h4>Free Delivery</h4><p>On orders over Rs. 2500</p></div></div>
+      <div class="feature-item"><div class="feature-icon">🌿</div><div><h4>Fresh Ingredients</h4><p>Sourced daily, never frozen</p></div></div>
+      <div class="feature-item"><div class="feature-icon">🔥</div><div><h4>Wood-Fired Oven</h4><p>Authentic 900°F bake</p></div></div>
+      <div class="feature-item"><div class="feature-icon">💯</div><div><h4>Quality Guaranteed</h4><p>Or your money back</p></div></div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pick your crust &amp; size</span>
+        <h2 class="section-title">Our <span class="accent">Full</span> Menu</h2>
+        <p class="section-subtitle">Ultimates, Legends, personal 10-inch pies and dessert pizzas — tap any item for full details, sizes and pricing.</p>
+      </div>
+
+      <div class="category-filter" id="categoryFilter"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+
+      <div class="dips-strip">
+        <div class="dips-head">
+          <div>
+            <h3>Add A Dip / Sauce</h3>
+            <p>Round out your order with a side of dip — Rs. 100 each.</p>
+          </div>
+        </div>
+        <div class="dips-grid" id="dipsGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.pexels.com/photos/16677736/pexels-photo-16677736.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=640" alt="Our chef preparing pizza" />
+        <div class="about-badge"><strong>Since</strong><span>2015</span></div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Crafted With <span class="accent">Passion</span>, Baked With Love</h2>
+        <p>What started as a small family kitchen in 2015 has grown into DBC — your daily dose of delicious, known for authentic, wood-fired pizzas made the traditional way.</p>
+        <p>Every dough is hand-stretched, every sauce is simmered from scratch, and every pizza is fired at 900°F. From our Ultimates range to Legends classics, we believe great pizza starts with great ingredients.</p>
+        <div class="about-features">
+          <div class="about-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Hand-Stretched Dough Daily</span></div>
+          <div class="about-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Premium Mozzarella &amp; Cheese Blends</span></div>
+          <div class="about-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Signature House Recipes</span></div>
+          <div class="about-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Family-Owned &amp; Operated</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our <span class="accent">Customers</span> Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>Best pizza in town, hands down. The crust is perfectly crispy and the Ultimate Chicken Supreme is my go-to order every single week.</p>
+          <div class="testimonial-author"><div class="avatar" style="background:linear-gradient(135deg,#c1272d,#e8a33d);">SJ</div><div><strong>Sarah Johnson</strong><small>Regular Customer</small></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>The Choco Crown dessert pizza is out of this world. Delivery is always on time and the food arrives piping hot. Highly recommend!</p>
+          <div class="testimonial-author"><div class="avatar" style="background:linear-gradient(135deg,#e8a33d,#f3c26e);">MR</div><div><strong>Michael Roberts</strong><small>Food Blogger</small></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>Family Friday nights are now DBC nights. The kids love the Margherita and my wife adores the Ultimate Tikka. 10/10!</p>
+          <div class="testimonial-author"><div class="avatar" style="background:linear-gradient(135deg,#28211b,#4f6047);">EL</div><div><strong>Emily Lawson</strong><small>Loyal Customer</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA / CONTACT ========== -->
+  <section class="cta-section" id="contact">
+    <div class="container cta-content">
+      <h2>Hungry? <span class="accent">Let's Fix That.</span></h2>
+      <p>Order now and get 20% off your first purchase. Use code <strong>DBCWELCOME</strong> at checkout.</p>
+      <a href="#menu" class="btn btn-gold btn-lg">Browse the Menu</a>
+    </div>
+  </section>
+</main>
+
+<!-- ========== CART SIDEBAR ========== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-sidebar" id="cartSidebar" aria-hidden="true">
+  <div class="cart-header">
+    <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg> Your Cart</h3>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter">
+    <div class="cart-summary">
+      <div class="cart-row"><span>Subtotal</span><span id="cartSubtotal">Rs. 0</span></div>
+      <div class="cart-row"><span>Delivery</span><span id="cartDelivery">Rs. 0</span></div>
+      <div class="cart-row cart-total"><span>Total</span><span id="cartTotal">Rs. 0</span></div>
+    </div>
+    <button class="btn btn-primary btn-lg btn-block" id="checkoutBtn">
+      Proceed to Checkout
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </button>
+  </div>
+</aside>
+
+<!-- ========== PRODUCT DETAIL MODAL / PAGE ========== -->
+<div class="modal-overlay" id="detailModal">
+  <div class="modal detail-modal" role="dialog" aria-labelledby="detailTitle">
+    <div class="modal-header">
+      <h3>Item Details</h3>
+      <button class="modal-close" id="detailClose" aria-label="Close details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <img id="detailImg" class="detail-hero-img" src="" alt="" />
+    <div class="detail-content">
+      <div class="detail-badges" id="detailBadges"></div>
+      <h2 class="detail-title" id="detailTitle">Pizza Name</h2>
+      <p class="detail-desc" id="detailDesc">Description</p>
+
+      <span class="detail-block-label">Choose Size</span>
+      <div class="size-options" id="detailSizes"></div>
+
+      <div class="detail-qty-row">
+        <span class="detail-block-label" style="margin-bottom:0;">Quantity</span>
+        <div class="qty-stepper" id="detailQtyStepper">
+          <button type="button" id="detailQtyMinus" aria-label="Decrease quantity">−</button>
+          <span id="detailQtyValue">1</span>
+          <button type="button" id="detailQtyPlus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+
+      <div class="detail-total-row">
+        <span>Item Total</span>
+        <strong id="detailTotalPrice">Rs. 0</strong>
+      </div>
+
+      <div class="detail-actions">
+        <button class="btn btn-ghost btn-lg" id="detailAddCart">Add to Cart</button>
+        <button class="btn btn-primary btn-lg" id="detailPlaceOrder">Place Order</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== CHECKOUT MODAL ========== -->
+<div class="modal-overlay" id="checkoutModal">
+  <div class="modal" role="dialog" aria-labelledby="checkoutTitle">
+    <div class="modal-header">
+      <h3 id="checkoutTitle">Checkout</h3>
+      <button class="modal-close" id="checkoutClose" aria-label="Close checkout">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <form class="modal-body" id="checkoutForm">
+      <div class="form-group">
+        <label for="custName">Full Name *</label>
+        <input type="text" id="custName" name="custName" required placeholder="John Doe" />
+      </div>
+      <div class="form-group">
+        <label for="custPhone">Phone Number *</label>
+        <input type="tel" id="custPhone" name="custPhone" required placeholder="+92 300 1234567" pattern="[0-9+\-\s]{7,15}" />
+      </div>
+      <div class="form-group">
+        <label for="custAddress">Delivery Address *</label>
+        <textarea id="custAddress" name="custAddress" required rows="3" placeholder="House #, Street, Area, City"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="custNotes">Delivery Notes (optional)</label>
+        <textarea id="custNotes" name="custNotes" rows="2" placeholder="e.g. Ring the doorbell twice"></textarea>
+      </div>
+      <div class="checkout-summary" id="checkoutSummary">
+        <h4>Order Summary</h4>
+        <div id="checkoutItems"></div>
+        <div class="checkout-line"><span>Subtotal</span><span id="checkoutSubtotal">Rs. 0</span></div>
+        <div class="checkout-line"><span>Delivery</span><span id="checkoutDeliveryFee">Rs. 0</span></div>
+        <div class="cart-row cart-total"><span>Total</span><span id="checkoutTotal">Rs. 0</span></div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg btn-block" id="checkoutSubmitBtn">
+        Place Order
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ========== SUCCESS MODAL ========== -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal success-modal">
+    <div class="modal-body">
+      <div class="success-icon">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3>Order Placed!</h3>
+      <p>Thanks, <span id="successName">friend</span> — your order is being fired up.</p>
+      <p>Estimated delivery: <strong>30–40 minutes</strong></p>
+      <div class="order-id-tag" id="successOrderId">#DBC0000</div>
+      <button class="btn btn-primary btn-lg btn-block" id="successCloseBtn">Back to Menu</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer" id="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="#" class="logo">
+        <img src="logo.jpg" alt="DBC Pizza logo" class="logo-img" style="width:48px;height:48px;" />
+        <span class="logo-text-wrap"><span class="logo-text">DBC</span></span>
+      </a>
+      <p>Authentic wood-fired pizzas, handcrafted with passion and delivered fresh to your door since 2015.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p style="margin-top:0;">📍 Cheema Chowk near UBL and Phalia Road</p>
+      <p>📞 ☎️ 90567-40094, 79862-79314</p>
+      <p>✉️ hello@dbcpizza.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Opening Hours</h4>
+      <p style="margin-top:0;">  10:00 am to 11:45 pm or 1:00 am.</p>
+
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container"><p>&copy; 2026 DBC Pizza. All rights reserved. Made with 🍕 &amp; ❤️</p></div>
+  </div>
+</footer>
+</body>
+</html>
+
